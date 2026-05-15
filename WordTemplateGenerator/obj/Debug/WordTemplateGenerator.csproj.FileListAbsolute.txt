@@ -1,0 +1,13 @@
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб26\WordTemplateGenerator\WordTemplateGenerator\bin\Debug\WordTemplateGenerator.exe.config
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб26\WordTemplateGenerator\WordTemplateGenerator\bin\Debug\WordTemplateGenerator.exe
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб26\WordTemplateGenerator\WordTemplateGenerator\bin\Debug\WordTemplateGenerator.pdb
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб26\WordTemplateGenerator\WordTemplateGenerator\obj\Debug\WordTemplateGenerator.csproj.AssemblyReference.cache
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб26\WordTemplateGenerator\WordTemplateGenerator\obj\Debug\WordTemplateGenerator.Properties.Resources.resources
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб26\WordTemplateGenerator\WordTemplateGenerator\obj\Debug\WordTemplateGenerator.csproj.GenerateResource.cache
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб26\WordTemplateGenerator\WordTemplateGenerator\obj\Debug\WordTemplateGenerator.csproj.CoreCompileInputs.cache
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб26\WordTemplateGenerator\WordTemplateGenerator\obj\Debug\WordTemplateGenerator.exe
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб26\WordTemplateGenerator\WordTemplateGenerator\obj\Debug\WordTemplateGenerator.pdb
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб26\WordTemplateGenerator\WordTemplateGenerator\obj\Debug\WordTemplateGenerator.exe.config
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб26\WordTemplateGenerator\WordTemplateGenerator\obj\Debug\WordTemplateGenerator.csproj.ResolveComReference.cache
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб26\WordTemplateGenerator\WordTemplateGenerator\obj\Debug\WordTemplateGenerator.Form1.resources
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб26\WordTemplateGenerator\WordTemplateGenerator\bin\Debug\Templates\Protokol_Template.dotx
